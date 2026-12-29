@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>WhiteCode</title>
+  <id>https://whitecode0618.github.io/</id>
+  <link href="https://whitecode0618.github.io/"/>
+  <link href="https://whitecode0618.github.io/atom.xml" rel="self" type="application/atom+xml"/>
+  <updated>2020-07-25T00:00:00Z</updated>
+  <author><name>WhiteCode</name></author>
+  <entry>
+    <title>Security Fundamentals</title>
+    <id>https://whitecode0618.github.io/2020/07/25/FirstTime/</id>
+    <link href="https://whitecode0618.github.io/2020/07/25/FirstTime/"/>
+    <published>2020-07-25T00:00:00Z</published>
+    <updated>2020-07-25T00:00:00Z</updated>
+    <summary>A practical introduction to security foundations, threats, risk, and defensive controls.</summary>
+  </entry>
+  <entry>
+    <title>Welcome to My Blog</title>
+    <id>https://whitecode0618.github.io/2020/07/23/hello-world/</id>
+    <link href="https://whitecode0618.github.io/2020/07/23/hello-world/"/>
+    <published>2020-07-23T00:00:00Z</published>
+    <updated>2020-07-23T00:00:00Z</updated>
+    <summary>A short introduction to WhiteCode and its technical notes.</summary>
+  </entry>
+</feed>
